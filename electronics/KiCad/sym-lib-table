@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "semubot_lidar_driver_schematics")(type "Altium")(uri "/home/andreas/Meriloo-thesis-2027-LiDAR-Navigation/electronics/Altium/semubot_lidar_driver_schematics.SchLib")(options "")(descr ""))
+  (lib (name "semubot_lidar_driver-altium-import")(type "KiCad")(uri "${KIPRJMOD}/semubot_lidar_driver-altium-import.kicad_sym")(options "")(descr ""))
+)
