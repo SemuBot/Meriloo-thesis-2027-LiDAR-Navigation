@@ -13,7 +13,7 @@ slam_toolbox:
     odom_frame: odom
     map_frame: map
     base_frame: base_link
-    scan_topic: /scan
+    scan_topic: /scan_filtered #Use /scan for unfiltered scans, /scan_filtered for filtered scans
     use_map_saver: true
     mode: mapping #localization
 

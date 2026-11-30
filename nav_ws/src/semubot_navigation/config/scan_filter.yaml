@@ -1,0 +1,16 @@
+#Currently a placeholder for the laser scan filter chain.
+
+scan_to_scan_filter_chain:
+  ros__parameters:
+    filter1:
+      name: battery_a
+      type: laser_filters/LaserScanAngularBoundsFilterInPlace
+      params:
+        lower_angle: 2.6
+        upper_angle: 3.2
+    filter2:
+      name: battery_b
+      type: laser_filters/LaserScanAngularBoundsFilterInPlace
+      params:
+        lower_angle: -3.2
+        upper_angle: -2.6
